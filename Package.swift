@@ -20,8 +20,8 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
-        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
+        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -41,18 +41,18 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATVungleAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATVungleAdapter.zip",
-            checksum: "9d541f85ca841d6ed5ec3f35b057a15576ea6d1ab947ad83b950a382f98381ee"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATVungleAdapter.zip",
+            checksum: "a991495a8e3cf2a55bf792f8d3036745386cc93cd6c774c1648c1284943fc8dc"
         ),
         .binaryTarget(
             name: "AATVungleBiddingAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATVungleBiddingAdapter.zip",
-            checksum: "637c13581f53d24ee08c733850406162c11b76374114e59bab41688ba28b2ff2"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATVungleBiddingAdapter.zip",
+            checksum: "4bbae1c38cf9357930799e3715df0a00ea5296ab0e66f8cf6b9e14783b0be9c6"
         ),
         .binaryTarget(
             name: "AATVungleAdsSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/VungleAdsSDK.zip",
-            checksum: "c93f2c6add4987e8010db1a31a1bf826d3158d2679c0cf8e7a19d35b7f3da985"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/VungleAdsSDK.zip",
+            checksum: "6013c3da1dc16b75e94f248fc8d366fbde06e7640f24ac630c16c7612ed43e49"
         ),
     ]
 )
